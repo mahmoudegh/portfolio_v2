@@ -1013,6 +1013,102 @@
           "height": null
         }
       }
+    },
+    {
+      "id": 26,
+      "slug": "one-page-resume",
+      "name": "One Page Resume",
+      "category": "practice-projects",
+      "status": "Practice",
+      "alt": "One Page Resume project screenshot",
+      "links": [
+        {
+          "label": "Preview",
+          "url": "https://one-page-resume-seven.vercel.app/",
+          "ariaLabel": "Preview One Page Resume website"
+        }
+      ],
+      "isVisible": true,
+      "company": {
+        "en": "Personal project",
+        "ar": "مشروع شخصي"
+      },
+      "date": null,
+      "description": {
+        "en": [
+          "A one-page resume website presenting professional experience, skills, projects, and contact information.",
+          "Built with HTML, CSS, and JavaScript for practice."
+        ],
+        "ar": [
+          "موقع سيرة ذاتية من صفحة واحدة يعرض الخبرة المهنية والمهارات والمشاريع ومعلومات التواصل.",
+          "أُنشئ باستخدام HTML وCSS وJavaScript لأغراض التدريب."
+        ]
+      },
+      "images": {
+        "lg": {
+          "src": null,
+          "width": null,
+          "height": null
+        },
+        "md": {
+          "src": null,
+          "width": null,
+          "height": null
+        },
+        "sm": {
+          "src": null,
+          "width": null,
+          "height": null
+        }
+      }
+    },
+    {
+      "id": 27,
+      "slug": "frontend-interview-qa",
+      "name": "Frontend Interview Q&A",
+      "category": "practice-projects",
+      "status": "Practice",
+      "alt": "Frontend Interview Q&A project screenshot",
+      "links": [
+        {
+          "label": "Preview",
+          "url": "https://frontend-question-answer.vercel.app/",
+          "ariaLabel": "Preview Frontend Interview Q&A website"
+        }
+      ],
+      "isVisible": true,
+      "company": {
+        "en": "Personal project",
+        "ar": "مشروع شخصي"
+      },
+      "date": null,
+      "description": {
+        "en": [
+          "A frontend interview question-and-answer app with progress tracking.",
+          "Supports English and Arabic; questions are updated using AI based on official documentation for each section."
+        ],
+        "ar": [
+          "تطبيق أسئلة وأجوبة لمقابلات الفرونت إند مع تتبع التقدم.",
+          "يدعم الإنجليزية والعربية، وتُحدَّث الأسئلة بالذكاء الاصطناعي استنادًا إلى الوثائق الرسمية لكل قسم."
+        ]
+      },
+      "images": {
+        "lg": {
+          "src": null,
+          "width": null,
+          "height": null
+        },
+        "md": {
+          "src": null,
+          "width": null,
+          "height": null
+        },
+        "sm": {
+          "src": null,
+          "width": null,
+          "height": null
+        }
+      }
     }
   ]
 }

@@ -179,6 +179,42 @@
         "src": "/images/project-detail-hero/movie-search-largeDesktop-2880-c40ea0cf323b.webp",
         "srcSet": "/images/project-detail-hero/movie-search-largeDesktop-480-bc1958dee7de.webp 480w, /images/project-detail-hero/movie-search-largeDesktop-768-67413b66a116.webp 768w, /images/project-detail-hero/movie-search-largeDesktop-1024-d5af9d86aa6d.webp 1024w, /images/project-detail-hero/movie-search-largeDesktop-1440-7488b9bda84b.webp 1440w, /images/project-detail-hero/movie-search-largeDesktop-1920-44ab75d83ddb.webp 1920w, /images/project-detail-hero/movie-search-largeDesktop-2560-5b28f6f309eb.webp 2560w, /images/project-detail-hero/movie-search-largeDesktop-2880-c40ea0cf323b.webp 2880w"
       }
+    },
+    "one-page-resume": {
+      "mobile": {
+        "src": "/images/project-detail-hero/one-page-resume-mobile-1170-bd8bad77ed69.webp",
+        "srcSet": "/images/project-detail-hero/one-page-resume-mobile-480-95d4775b18e6.webp 480w, /images/project-detail-hero/one-page-resume-mobile-768-dcdfad65e8b7.webp 768w, /images/project-detail-hero/one-page-resume-mobile-1024-54beca9514c6.webp 1024w, /images/project-detail-hero/one-page-resume-mobile-1170-bd8bad77ed69.webp 1170w"
+      },
+      "tablet": {
+        "src": "/images/project-detail-hero/one-page-resume-tablet-1668-38b68771f8d1.webp",
+        "srcSet": "/images/project-detail-hero/one-page-resume-tablet-480-8b5e034dc5ab.webp 480w, /images/project-detail-hero/one-page-resume-tablet-768-8602255d4460.webp 768w, /images/project-detail-hero/one-page-resume-tablet-1024-739072f423eb.webp 1024w, /images/project-detail-hero/one-page-resume-tablet-1440-11bb239b39b5.webp 1440w, /images/project-detail-hero/one-page-resume-tablet-1668-38b68771f8d1.webp 1668w"
+      },
+      "desktop": {
+        "src": "/images/project-detail-hero/one-page-resume-desktop-2560-a5d15b1b6095.webp",
+        "srcSet": "/images/project-detail-hero/one-page-resume-desktop-480-e8b1e932908f.webp 480w, /images/project-detail-hero/one-page-resume-desktop-768-398861eb8983.webp 768w, /images/project-detail-hero/one-page-resume-desktop-1024-445bbf32a3b1.webp 1024w, /images/project-detail-hero/one-page-resume-desktop-1440-1fbc68176746.webp 1440w, /images/project-detail-hero/one-page-resume-desktop-1920-6e61a515fffe.webp 1920w, /images/project-detail-hero/one-page-resume-desktop-2560-a5d15b1b6095.webp 2560w"
+      },
+      "largeDesktop": {
+        "src": "/images/project-detail-hero/one-page-resume-largeDesktop-2880-2b821f38310c.webp",
+        "srcSet": "/images/project-detail-hero/one-page-resume-largeDesktop-480-8eb641a6851e.webp 480w, /images/project-detail-hero/one-page-resume-largeDesktop-768-ed005941e8c0.webp 768w, /images/project-detail-hero/one-page-resume-largeDesktop-1024-b316ffa5e180.webp 1024w, /images/project-detail-hero/one-page-resume-largeDesktop-1440-a2e858e79b8d.webp 1440w, /images/project-detail-hero/one-page-resume-largeDesktop-1920-4a3c96d8b170.webp 1920w, /images/project-detail-hero/one-page-resume-largeDesktop-2560-efc230aaa687.webp 2560w, /images/project-detail-hero/one-page-resume-largeDesktop-2880-2b821f38310c.webp 2880w"
+      }
+    },
+    "frontend-interview-qa": {
+      "mobile": {
+        "src": "/images/project-detail-hero/frontend-interview-qa-mobile-1170-6908259d8b32.webp",
+        "srcSet": "/images/project-detail-hero/frontend-interview-qa-mobile-480-3f2c6b221018.webp 480w, /images/project-detail-hero/frontend-interview-qa-mobile-768-dfd817e89c21.webp 768w, /images/project-detail-hero/frontend-interview-qa-mobile-1024-a40a8cc1fbdc.webp 1024w, /images/project-detail-hero/frontend-interview-qa-mobile-1170-6908259d8b32.webp 1170w"
+      },
+      "tablet": {
+        "src": "/images/project-detail-hero/frontend-interview-qa-tablet-1668-05faefc59d9d.webp",
+        "srcSet": "/images/project-detail-hero/frontend-interview-qa-tablet-480-4800dbdad98b.webp 480w, /images/project-detail-hero/frontend-interview-qa-tablet-768-ff8a14bc4404.webp 768w, /images/project-detail-hero/frontend-interview-qa-tablet-1024-43337f95020a.webp 1024w, /images/project-detail-hero/frontend-interview-qa-tablet-1440-ba9e5f3b18d7.webp 1440w, /images/project-detail-hero/frontend-interview-qa-tablet-1668-05faefc59d9d.webp 1668w"
+      },
+      "desktop": {
+        "src": "/images/project-detail-hero/frontend-interview-qa-desktop-2560-a1ed998b1a4b.webp",
+        "srcSet": "/images/project-detail-hero/frontend-interview-qa-desktop-480-602327db90db.webp 480w, /images/project-detail-hero/frontend-interview-qa-desktop-768-67120b989a06.webp 768w, /images/project-detail-hero/frontend-interview-qa-desktop-1024-8671ca9feb07.webp 1024w, /images/project-detail-hero/frontend-interview-qa-desktop-1440-f4755b100791.webp 1440w, /images/project-detail-hero/frontend-interview-qa-desktop-1920-407b488fd0dd.webp 1920w, /images/project-detail-hero/frontend-interview-qa-desktop-2560-a1ed998b1a4b.webp 2560w"
+      },
+      "largeDesktop": {
+        "src": "/images/project-detail-hero/frontend-interview-qa-largeDesktop-2880-c8902b965d2c.webp",
+        "srcSet": "/images/project-detail-hero/frontend-interview-qa-largeDesktop-480-ddd8b09486aa.webp 480w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-768-71694ae1c8bd.webp 768w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-1024-f31fcc192248.webp 1024w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-1440-43d9e5cb1366.webp 1440w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-1920-74e1a076b6d7.webp 1920w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-2560-862e2f7a13e7.webp 2560w, /images/project-detail-hero/frontend-interview-qa-largeDesktop-2880-c8902b965d2c.webp 2880w"
+      }
     }
   }
 }

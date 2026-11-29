@@ -639,6 +639,134 @@
           "height": 878
         }
       ]
+    },
+    "one-page-resume": {
+      "mobile": {
+        "src": "/images/project-card-thumbnails/one-page-resume-mobile-card-1170-efca8cf43079.webp",
+        "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-card-320-9c135bc8490d.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-card-480-6c8950bedb03.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-card-640-84fb6fbbbd5a.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-card-960-f4e6e4e4d954.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-card-1170-efca8cf43079.webp 1170w",
+        "width": 1170,
+        "height": 1463
+      },
+      "tablet": {
+        "src": "/images/project-card-thumbnails/one-page-resume-tablet-card-1600-7f0ac727ea5b.webp",
+        "srcSet": "/images/project-card-thumbnails/one-page-resume-tablet-card-320-570b8f9b408e.webp 320w, /images/project-card-thumbnails/one-page-resume-tablet-card-480-4f4b17437d1c.webp 480w, /images/project-card-thumbnails/one-page-resume-tablet-card-640-20aa51a975cb.webp 640w, /images/project-card-thumbnails/one-page-resume-tablet-card-960-f5d9f56c68c6.webp 960w, /images/project-card-thumbnails/one-page-resume-tablet-card-1280-1c39ad6bbeaf.webp 1280w, /images/project-card-thumbnails/one-page-resume-tablet-card-1600-7f0ac727ea5b.webp 1600w",
+        "width": 1600,
+        "height": 2000
+      },
+      "phone": [
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-0-1170-b4a9bcad7038.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-0-320-458e5c7ecfef.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-0-480-9f6ad383e0ae.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-0-640-825e96764b01.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-0-960-453bdcc7c505.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-0-1170-b4a9bcad7038.webp 1170w",
+          "width": 1170,
+          "height": 2340
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-1-1170-79fd5d37e6a4.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-1-320-9c351a579ebe.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-1-480-72fb56d4b0a3.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-1-640-b8ad45b6a8bb.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-1-960-e4e308dec00c.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-1-1170-79fd5d37e6a4.webp 1170w",
+          "width": 1170,
+          "height": 1755
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-2-1170-e2d8ac0fd96b.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-2-320-c26e27c3ff05.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-2-480-d77196aa15f0.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-2-640-6c2e8aa94da8.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-2-960-a9b8827e697e.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-2-1170-e2d8ac0fd96b.webp 1170w",
+          "width": 1170,
+          "height": 1560
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-3-1170-efca8cf43079.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-3-320-9c135bc8490d.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-3-480-6c8950bedb03.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-3-640-84fb6fbbbd5a.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-3-960-f4e6e4e4d954.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-3-1170-efca8cf43079.webp 1170w",
+          "width": 1170,
+          "height": 1463
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-4-1170-cc22a97fc0ee.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-4-320-a7be1744212a.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-4-480-f40ad27005f7.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-4-640-170b5c3a2dd8.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-4-960-79f0d820893d.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-4-1170-cc22a97fc0ee.webp 1170w",
+          "width": 1170,
+          "height": 1404
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-5-1170-b5d69b66afbf.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-5-320-c3b79619ae43.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-5-480-343e35e0427a.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-5-640-00b7a6540a59.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-5-960-95330cc04ae9.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-5-1170-b5d69b66afbf.webp 1170w",
+          "width": 1170,
+          "height": 1170
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-6-1170-b4b86378eebd.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-6-320-701338b396c4.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-6-480-50334b1cc511.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-6-640-5ed96d43c8d7.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-6-960-a511ea79b1a1.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-6-1170-b4b86378eebd.webp 1170w",
+          "width": 1170,
+          "height": 975
+        },
+        {
+          "src": "/images/project-card-thumbnails/one-page-resume-mobile-phone-7-1170-29085b4f4c92.webp",
+          "srcSet": "/images/project-card-thumbnails/one-page-resume-mobile-phone-7-320-2fb655d3bdff.webp 320w, /images/project-card-thumbnails/one-page-resume-mobile-phone-7-480-114723eaace8.webp 480w, /images/project-card-thumbnails/one-page-resume-mobile-phone-7-640-a3020d81d324.webp 640w, /images/project-card-thumbnails/one-page-resume-mobile-phone-7-960-608835c59c9a.webp 960w, /images/project-card-thumbnails/one-page-resume-mobile-phone-7-1170-29085b4f4c92.webp 1170w",
+          "width": 1170,
+          "height": 878
+        }
+      ]
+    },
+    "frontend-interview-qa": {
+      "mobile": {
+        "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-card-1170-e5cb28b2a641.webp",
+        "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-card-320-843810476bac.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-card-480-0121228df305.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-card-640-2a3f6cfe9435.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-card-960-3fb2e1e1491a.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-card-1170-e5cb28b2a641.webp 1170w",
+        "width": 1170,
+        "height": 1463
+      },
+      "tablet": {
+        "src": "/images/project-card-thumbnails/frontend-interview-qa-tablet-card-1600-0f7cb653e2b3.webp",
+        "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-tablet-card-320-ceb1a2fe370b.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-tablet-card-480-c6689f390956.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-tablet-card-640-0dbe5859002d.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-tablet-card-960-57d1b3235e6c.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-tablet-card-1280-e307710bf7a5.webp 1280w, /images/project-card-thumbnails/frontend-interview-qa-tablet-card-1600-0f7cb653e2b3.webp 1600w",
+        "width": 1600,
+        "height": 2000
+      },
+      "phone": [
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-1170-54c1ae1174b1.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-320-5b29c005836c.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-480-2aad7756ae86.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-640-3b07cea12d1d.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-960-252fd3982001.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-0-1170-54c1ae1174b1.webp 1170w",
+          "width": 1170,
+          "height": 2340
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-1170-de10ac0e3fc3.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-320-5de93f9f5182.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-480-f5716c6cc4d4.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-640-75bb1a7ec80e.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-960-abc392e3ca11.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-1-1170-de10ac0e3fc3.webp 1170w",
+          "width": 1170,
+          "height": 1755
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-1170-a50d9e5f32af.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-320-a01fe172e412.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-480-f6ccdea56756.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-640-c18d4ffd21de.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-960-2c17162e490f.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-2-1170-a50d9e5f32af.webp 1170w",
+          "width": 1170,
+          "height": 1560
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-1170-e5cb28b2a641.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-320-843810476bac.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-480-0121228df305.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-640-2a3f6cfe9435.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-960-3fb2e1e1491a.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-3-1170-e5cb28b2a641.webp 1170w",
+          "width": 1170,
+          "height": 1463
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-1170-64c3a81ddbac.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-320-5341c79a6355.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-480-2bb195e676c5.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-640-2d5662e6e21a.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-960-a7086de95f32.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-4-1170-64c3a81ddbac.webp 1170w",
+          "width": 1170,
+          "height": 1404
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-1170-3719fb04de1a.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-320-a581c74f30b9.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-480-592ce887a09f.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-640-cd8eac575ee3.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-960-60b8b6bcc7c3.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-5-1170-3719fb04de1a.webp 1170w",
+          "width": 1170,
+          "height": 1170
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-1170-4c7c9fde3a32.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-320-b06b84f4aa2d.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-480-0d6525a13447.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-640-362880f528af.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-960-269026c42087.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-6-1170-4c7c9fde3a32.webp 1170w",
+          "width": 1170,
+          "height": 975
+        },
+        {
+          "src": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-1170-240fd60b5961.webp",
+          "srcSet": "/images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-320-3578bf37fbab.webp 320w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-480-6ef56352dbba.webp 480w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-640-c41577b8c424.webp 640w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-960-d208a82a07e5.webp 960w, /images/project-card-thumbnails/frontend-interview-qa-mobile-phone-7-1170-240fd60b5961.webp 1170w",
+          "width": 1170,
+          "height": 878
+        }
+      ]
     }
   }
 }
