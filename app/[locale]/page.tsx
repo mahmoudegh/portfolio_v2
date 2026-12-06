@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { WorkListing } from "@/src/components/work-listing";
-import { getVisibleProjects, isLocale, site } from "@/src/data/site";
+import { getLanguageAlternates, getVisibleProjects, isLocale, site } from "@/src/data/site";
 import { getProjectCardImageSet } from "@/src/data/project-images.server";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical: `/${locale}`,
-      languages: { en: "/en", ar: "/ar" },
+      languages: getLanguageAlternates(""),
     },
     openGraph: {
       type: "website",

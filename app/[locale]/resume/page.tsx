@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/src/components/header";
-import { isLocale, site } from "@/src/data/site";
+import { getLanguageAlternates, isLocale, site } from "@/src/data/site";
 import { getMessages } from "@/src/data/translations";
 import { CvDocument } from "@/src/components/cv-document";
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical: `/${rawLocale}/resume`,
-      languages: { en: "/en/resume", ar: "/ar/resume" },
+      languages: getLanguageAlternates("/resume"),
     },
     robots: { index: true, follow: true },
     openGraph: {

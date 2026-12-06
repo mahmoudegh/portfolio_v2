@@ -4,7 +4,7 @@ import { ContactMethods } from "@/src/components/contact-methods";
 import { Header } from "@/src/components/header";
 import { Icon } from "@/src/components/icon";
 import { experience } from "@/src/data/experience";
-import { certificates, contact, isLocale, site, skills } from "@/src/data/site";
+import { certificates, contact, getLanguageAlternates, isLocale, site, skills } from "@/src/data/site";
 import { getMessages } from "@/src/data/translations";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical: `/${rawLocale}/about`,
-      languages: { en: "/en/about", ar: "/ar/about" },
+      languages: getLanguageAlternates("/about"),
     },
     openGraph: {
       type: "profile",

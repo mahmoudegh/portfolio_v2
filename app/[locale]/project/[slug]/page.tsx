@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/src/components/header";
 import { Icon } from "@/src/components/icon";
-import { getProjectBySlug, getVisibleProjects, isLocale, site } from "@/src/data/site";
+import { getLanguageAlternates, getProjectBySlug, getVisibleProjects, isLocale, site } from "@/src/data/site";
 import { getProjectDetailHeroImageSet, getProjectShareImage } from "@/src/data/project-images.server";
 import { getMessages } from "@/src/data/translations";
 import { ProjectDetailHeroImage } from "@/src/components/project-image";
@@ -36,10 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical: route,
-      languages: {
-        en: `/en/project/${project.slug}`,
-        ar: `/ar/project/${project.slug}`,
-      },
+      languages: getLanguageAlternates(`/project/${project.slug}`),
     },
     openGraph: {
       type: "article",

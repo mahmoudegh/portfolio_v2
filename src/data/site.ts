@@ -5,6 +5,17 @@ import projectsSource from "@/content/projects.json";
 
 export type Locale = "en" | "ar";
 export const locales: Locale[] = ["en", "ar"];
+// The root URL redirects here, so it is also the hreflang x-default target.
+export const defaultLocale: Locale = "en";
+
+/** hreflang alternates for a path without its locale prefix, such as "", "/about" or "/project/<slug>". */
+export function getLanguageAlternates(path: string): Record<Locale | "x-default", string> {
+  return {
+    en: `/en${path}`,
+    ar: `/ar${path}`,
+    "x-default": `/${defaultLocale}${path}`,
+  };
+}
 
 export const site = {
   url: "https://mahmoud-galal.vercel.app",
