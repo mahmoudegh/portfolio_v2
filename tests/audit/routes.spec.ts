@@ -10,8 +10,9 @@ const routes = JSON.parse(process.env.AUDIT_ROUTES_JSON ?? "[]") as AuditRoute[]
 const baseURL = process.env.AUDIT_BASE_URL;
 const excludedCvPreview = "/mahmoud_galal_frontend_web_developer_cv.pdf";
 
-if (routes.length !== 27 || routes.some(({ path }) => path === excludedCvPreview || path === "/cv-file" || /\.pdf(?:$|[?#])/i.test(path))) {
-  throw new Error("Playwright audit routes must contain the 27 eligible HTML routes and exclude CV resources.");
+// Route count and project coverage are validated against content/projects.json by loadEligibleRoutes().
+if (routes.length === 0 || routes.some(({ path }) => path === excludedCvPreview || path === "/cv-file" || /\.pdf(?:$|[?#])/i.test(path))) {
+  throw new Error("Playwright audit routes must contain the eligible HTML routes and exclude CV resources.");
 }
 
 const discoveredLinks = new Map<string, Set<string>>();

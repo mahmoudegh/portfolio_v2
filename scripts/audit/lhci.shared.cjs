@@ -4,8 +4,20 @@ const { resolve } = require("node:path");
 
 const ROOT = resolve(__dirname, "../..");
 const ROUTES_FILE = resolve(__dirname, "routes.json");
+const PROJECTS_FILE = resolve(ROOT, "content", "projects.json");
 const LIVE_ORIGIN = "https://mahmoud-galal.vercel.app";
-const EXPECTED_ROUTE_COUNT = 27;
+const LOCALES = ["en", "ar"];
+// Home, about and resume in each locale, plus the CV download interstitial.
+const STATIC_ROUTE_COUNT = 3 * LOCALES.length + 1;
+
+function loadVisibleProjectSlugs() {
+  try {
+    const { projects } = JSON.parse(require("node:fs").readFileSync(PROJECTS_FILE, "utf8"));
+    return projects.filter((project) => project.isVisible).map((project) => project.slug);
+  } catch (error) {
+    throw new Error(`Unable to load visible projects from ${PROJECTS_FILE}: ${error.message}`);
+  }
+}
 
 function loadEligibleRoutes() {
   let inventory;
@@ -29,16 +41,27 @@ function loadEligibleRoutes() {
     && !/\.pdf(?:$|[?#])/i.test(route.path)
   ));
 
-  if (routes.length !== EXPECTED_ROUTE_COUNT) {
-    throw new Error(
-      `Expected ${EXPECTED_ROUTE_COUNT} eligible HTML audit routes, found ${routes.length}.`,
-    );
-  }
-
   const paths = new Set();
   for (const route of routes) {
     if (paths.has(route.path)) throw new Error(`Duplicate audit route: ${route.path}`);
     paths.add(route.path);
+  }
+
+  const visibleSlugs = loadVisibleProjectSlugs();
+  const missingProjectRoutes = visibleSlugs
+    .flatMap((slug) => LOCALES.map((locale) => `/${locale}/project/${slug}`))
+    .filter((path) => !paths.has(path));
+  if (missingProjectRoutes.length) {
+    throw new Error(
+      `Audit route inventory is missing visible project routes: ${missingProjectRoutes.join(", ")}. Update ${ROUTES_FILE}.`,
+    );
+  }
+
+  const expectedRouteCount = STATIC_ROUTE_COUNT + visibleSlugs.length * LOCALES.length;
+  if (routes.length !== expectedRouteCount) {
+    throw new Error(
+      `Expected ${expectedRouteCount} eligible HTML audit routes (${visibleSlugs.length} visible projects), found ${routes.length}. Update ${ROUTES_FILE}.`,
+    );
   }
 
   return routes;
@@ -119,7 +142,6 @@ function createConfig(environment, device) {
 }
 
 module.exports = {
-  EXPECTED_ROUTE_COUNT,
   LIVE_ORIGIN,
   ROOT,
   createConfig,

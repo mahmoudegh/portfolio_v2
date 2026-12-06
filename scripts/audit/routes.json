@@ -184,6 +184,34 @@
       "projectSlug": "movie-search"
     },
     {
+      "path": "/en/project/one-page-resume",
+      "type": "html",
+      "locale": "en",
+      "category": "project-detail",
+      "projectSlug": "one-page-resume"
+    },
+    {
+      "path": "/ar/project/one-page-resume",
+      "type": "html",
+      "locale": "ar",
+      "category": "project-detail",
+      "projectSlug": "one-page-resume"
+    },
+    {
+      "path": "/en/project/frontend-interview-qa",
+      "type": "html",
+      "locale": "en",
+      "category": "project-detail",
+      "projectSlug": "frontend-interview-qa"
+    },
+    {
+      "path": "/ar/project/frontend-interview-qa",
+      "type": "html",
+      "locale": "ar",
+      "category": "project-detail",
+      "projectSlug": "frontend-interview-qa"
+    },
+    {
       "path": "/mahmoud_galal_frontend_web_developer_cv.pdf",
       "type": "html",
       "locale": null,
@@ -191,10 +219,10 @@
     }
   ],
   "verification": {
-    "expectedTotal": 28,
-    "actualTotal": 28,
+    "expectedTotal": 32,
+    "actualTotal": 32,
     "byType": {
-      "html": 28,
+      "html": 32,
       "pdf": 0
     },
     "byCategory": {
@@ -202,15 +230,15 @@
       "cv-download": 1,
       "cv-preview": 1,
       "home": 2,
-      "project-detail": 20,
+      "project-detail": 24,
       "resume": 2
     },
     "duplicatePaths": [],
     "missingRoutes": [],
-    "visibleProjects": 10,
-    "localizedProjectPages": 20,
+    "visibleProjects": 12,
+    "localizedProjectPages": 24,
     "projectsMissingEnglishOrArabicDescriptions": [],
-    "sitemapHtmlRoutesCovered": 27,
+    "sitemapHtmlRoutesCovered": 31,
     "sitemapMissingPrimaryRoutes": [
       "/mahmoud_galal_frontend_web_developer_cv.pdf"
     ],
